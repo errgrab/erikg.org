@@ -55,15 +55,19 @@ function sayHello() {
 Try pressing <kbd>ctrl</kbd> + <kbd>d</kbd>.
 
 ### Some table
-| Company                    | Contact         | Country |
-|----------------------------|-----------------|---------|
-| Alfreds Futterkiste        | Maria Anders    | Germany |
-| Centro comercial Moctezuma | Francisco Chang | Mexico  |
+| Console | Resolution   | Language/VM        | Sound |
+|---------|--------------|--------------------|-------|
+| Pico-8  | 128x128      | Lua                | 4 Ch  |
+| Tic-80  | 240x136      | Lua, JS, WASM, ... | 4 Ch  |
+| CToy    | 128x128      | C                  |       |
+| MicroW8 | 320x240      | WASM               |       |
+| Varvara | Configurable | Uxntal (uxn VM)    | 4 Ch  |
+| WASM-4  | 160x160      | WASM               | 4 Ch  |
+| LIKO-12 | 192x128      | Lua                | 4 Ch  |
 
 ### Some links
-
 - this is a link for [my own website](/me).
-- This is a link for [my favorite website](https://xxiivv.com/).
+- This is a link for [an outsite website](https://xxiivv.com/).
 - This is a <a class="broken">broken link</a>.
 
 ### Some lists

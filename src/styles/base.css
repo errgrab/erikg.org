@@ -4,7 +4,7 @@
     background-color:light-dark(#fff, #000);color:light-dark(#000, #fff)
 }
 html {color-scheme:light dark;}
-body {max-width:750px;margin:0 auto;padding:30px;}
+body {max-width:80ch;margin:0 auto;padding:30px;}
 body > *, main > * {margin-bottom:30px}
 
 a {color:inherit;}
