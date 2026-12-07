@@ -2,12 +2,8 @@
 layout: layouts/base.html
 title: Me
 permalink: /me/
-eyebrow: "open to work &bull; São Paulo, SP, Brasil"
+eyebrow: Open to work &bull; São Paulo, SP, Brasil
 ---
-
-{% if eyebrow %}
-	{{ eyebrow | prepend: '<p class="eyebrow">' | append: '</p>' }}
-{% endif %}
 
 ## Developer </br> _& artist_
 
@@ -47,9 +43,3 @@ I like low-level, game-dev, VR, compilers, virtual machines, programming languag
 - [eriklustosa@gmail.com](mailto:eriklustosa@gmail.com)
 - [github.com/errgrab](https://github.com/errgrab)
 - [linkedin.com/in/errgrab](https://linkedin.com/in/errgrab)
-
-<style>
-.eyebrow { padding: 5px 0; font-size: 12px; letter-spacing: .28em; text-transform: uppercase; }
-.cols { display: flex; flex-wrap: wrap; gap: 30px; }
-.cols > * { flex: 1 1 270px; }
-</style>
