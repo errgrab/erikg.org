@@ -75,6 +75,7 @@ export default function(config) {
 	config.addPlugin(syntaxHighlight);
 	config.addPassthroughCopy("src/assets");
 	config.addPassthroughCopy("src/styles");
+	config.addPassthroughCopy("src/scripts");
 	config.setLibrary("md", md);
 
 	config.addPairedShortcode("slot", (content, cls = "") => {
