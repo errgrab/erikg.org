@@ -9,8 +9,11 @@ main, #home {position:fixed;inset:0}
 pre {position:absolute;inset:0;font-family:monospace;user-select:none;pointer-events:none}
 .bg {opacity:.5}
 
-.home-link {position:absolute;top:50%;left:50%;width:clamp(20ch, 40ch, 80ch);transform:translate(-50%, -50%);mix-blend-mode:difference;transition:transform .2s}
-.home-link:hover, .home-link:focus-visible {transform:translate(-50%, -50%) scale(1.5);outline:0}
-.home-link:hover svg #f {fill:red;stroke:red}
-.home-link:hover svg #e {fill:none;stroke:red}
+.home-link {position:absolute;top:50%;left:50%;width:clamp(10ch, 20ch, 40ch);transform:translate(-50%, -50%);mix-blend-mode:difference;transition:transform .2s}
+.home-link:hover, .home-link:focus-visible {mix-blend-mode:normal;transform:translate(-50%, -50%) scale(1.1);outline:0}
+/*
+.home-link:hover svg {background: white}
+.home-link:hover svg #f {fill:black;stroke:black}
+.home-link:hover svg #e {fill:none;stroke:black}
+*/
 svg {display:block;width:100%}
