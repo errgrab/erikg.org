@@ -1,5 +1,5 @@
-const container = document.querySelector("#home-canvas");
-if (!container) throw new Error("Home canvas container not found");
+const container = document.querySelector("#home");
+if (!container) throw new Error("Home container not found");
 
 const RAMP_DARK = " .:-=+*#%@";
 const RAMP_LIGHT = [...RAMP_DARK].reverse().join("");
