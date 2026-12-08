@@ -90,9 +90,32 @@ const pre = document.createElement("pre");
 pre.setAttribute("aria-hidden", "true");
 container.appendChild(pre);
 
+const bg = document.createElement("pre");
+bg.className = "bg";
+bg.setAttribute("aria-hidden", "true");
+container.insertBefore(bg, pre);
+
+function buildBackground() {
+  const chars = "·.:'`,";
+  const rows = new Array(H);
+  for (let y = 0; y < H; y++) {
+    let s = "";
+    for (let x = 0; x < W; x++) {
+      // cheap stable hash, so the texture doesn't reshuffle every frame
+      const h = Math.imul(x, 73856093) ^ Math.imul(y, 19349663);
+      const r = (h >>> 0) % 100;
+      s += r < 14 ? chars[r % chars.length] : " ";
+    }
+    rows[y] = s;
+  }
+  bg.style.fontSize = pre.style.fontSize;
+  bg.style.lineHeight = pre.style.lineHeight;
+  bg.textContent = rows.join("\n");
+}
+
 let W = 1, H = 1, aspect = 1, zbuf, lbuf;
 function resize() {
-  const fontPx = window.innerWidth < 700 ? 8 : 10;
+  const fontPx = window.innerWidth < 700 ? 14 : 18;
   pre.style.fontSize = fontPx + "px";
   pre.style.lineHeight = fontPx + "px";
 
@@ -112,7 +135,7 @@ function resize() {
 new ResizeObserver(resize).observe(container);
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(resize);
 resize();
-
+buildBackground();
 // ---- input ----
 let mouseX = 0, mouseY = 0;
 function updatePointer(cx, cy) {
