@@ -1,8 +1,9 @@
 ---
-layout: layouts/base.html
+layout: base.html
 title: Test
-permalink: /test/
 eyebrow: A Work in Progress...
+tags:
+    - notes
 ---
 
 # This is a TEST page

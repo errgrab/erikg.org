@@ -1,7 +1,6 @@
 ---
-layout: layouts/base.html
+layout: base.html
 title: Gallery
-permalink: /gallery/
 script: /js/gallery.js
 images:
   - old-animated-wrong.gif

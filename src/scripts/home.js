@@ -1,4 +1,5 @@
-const container = document.querySelector("#home");
+const $ = s => document.querySelector(s);
+const container = $("#home")
 if (!container) throw new Error("Home container not found");
 
 const RAMP_DARK = " .:-=+*#%@";

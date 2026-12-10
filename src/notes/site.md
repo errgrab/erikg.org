@@ -1,7 +1,6 @@
 ---
-layout: layouts/base.html
+layout: base.html
 title: MAIN
-permalink: /site/
 ---
 
 # MAIN

@@ -1,7 +1,6 @@
 ---
-layout: layouts/base.html
+layout: base.html
 title: Me
-permalink: /me/
 eyebrow: Open to work &bull; São Paulo, SP, Brasil
 ---
 
