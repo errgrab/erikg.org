@@ -1,9 +1,11 @@
 ---
 layout: base.html
 title: Main
+permalink: /main/
 eyebrow: SYSTEM // INDEX
 ---
 
+<!-- TODO: make a good front-page
 <nav aria-label="Primary sections">
   <ul>
     <li><a href="/site/" class="self">~/index</a></li>
@@ -80,3 +82,12 @@ eyebrow: SYSTEM // INDEX
     {% endfor %}
   </tbody>
 </table>
+-->
+
+<nav>
+
+{% for note in collections.notes %}
+- [{{ note.data.title }}](/{{ note.fileSlug }})
+{% endfor %}
+
+</nav>
